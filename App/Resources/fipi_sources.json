@@ -1,0 +1,37 @@
+{
+  "title": "Официальные источники ФИПИ",
+  "checked": "2026-12-19",
+  "note": "Ссылки ведут на официальные банки ФИПИ. Банк не предоставляет стабильные публичные URL на каждую отдельную карточку задания; для поиска конкретной позиции выберите предмет и отфильтруйте задания по теме/типу. Номер задания КИМ не всегда равен внутреннему идентификатору банка.",
+  "banks": {
+    "oge": {
+      "label": "Открытый банк заданий ОГЭ",
+      "url": "https://oge.fipi.ru/bank/index.php?crproj=BD98FF424631BFE24D6010A4B1266CA8",
+      "official_landing": "https://fipi.ru/oge/otkrytyy-bank-zadaniy-oge",
+      "subjects": [
+        "Физика",
+        "Русский язык",
+        "Математика",
+        "История",
+        "Обществознание",
+        "Английский язык"
+      ]
+    },
+    "ege": {
+      "label": "Открытый банк заданий ЕГЭ",
+      "url": "https://ege.fipi.ru/bank/",
+      "official_landing": "https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege",
+      "subjects": [
+        "Физика",
+        "Русский язык",
+        "Математика",
+        "История",
+        "Обществознание",
+        "Английский язык"
+      ]
+    },
+    "oge_documents": "https://fipi.ru/oge/demoversii-specifikacii-kodifikatory",
+    "ege_documents": "https://fipi.ru/ege/demoversii-specifikacii-kodifikatory",
+    "oge_navigator": "https://fipi.ru/navigator-podgotovki/navigator-oge",
+    "ege_navigator": "https://fipi.ru/navigator-podgotovki/navigator-ege"
+  }
+}
